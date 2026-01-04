@@ -1,0 +1,113 @@
+
+body {
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f5f7fa;
+  color: #1a1a2e;
+  text-align: center;
+}
+
+/* Header */
+header {
+  background: #1a1a2e;
+  color: #fff;
+  padding: 40px 20px 20px 20px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.5em;
+}
+
+header p {
+  margin: 5px 0 0 0;
+  font-size: 1.1em;
+  font-weight: normal;
+}
+
+/* Navigation Bar */
+nav {
+  background: #2e2f4d;
+  padding: 10px 0;
+}
+
+nav a {
+  color: #fff;
+  margin: 0 20px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1em;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Sections */
+section {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #fff;
+  border-radius: 10px;
+  padding: 30px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+/* Section Headings */
+h2 {
+  color: #1a1a2e;
+  border-bottom: 2px solid #1a1a2e;
+  padding-bottom: 5px;
+  margin-bottom: 20px;
+}
+
+/* About Section */
+.profile-photo {
+  float: left;
+  width: 150px;
+  border-radius: 10px;
+  margin-right: 20px;
+  margin-bottom: 20px;
+}
+
+/* Projects */
+.projects-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.project-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  width: 300px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  text-align: left;
+}
+
+.family-photo {
+  width: 500px; 
+  height: auto; 
+  border-radius: 10px; 
+  margin: 10px; 
+}
+
+
+.hobby-photo {
+  width: 300px; 
+  height: auto; 
+  border-radius: 10px; 
+  margin: 10px; 
+}
+
+.friends-photo {
+  width: 300px; 
+  height: auto; 
+  border-radius: 10px; 
+  margin: 10px; 
+}
+
